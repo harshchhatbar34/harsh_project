@@ -1,0 +1,47 @@
+{
+  "best_model": "gradient_boosting",
+  "best_cv_accuracy": 0.49941357162803685,
+  "models": {
+    "random_forest": {
+      "cv_accuracy": 0.49779391231499587,
+      "cv_std": 0.001797651710631798,
+      "in_sample_f1_A": 0.8286,
+      "in_sample_f1_B": 0.8259
+    },
+    "gradient_boosting": {
+      "cv_accuracy": 0.49941357162803685,
+      "cv_std": 0.002465334650024383,
+      "in_sample_f1_A": 0.6407,
+      "in_sample_f1_B": 0.633
+    },
+    "xgboost": {
+      "cv_accuracy": 0.49921809550404916,
+      "cv_std": 0.005148084959703896,
+      "in_sample_f1_A": 0.6808,
+      "in_sample_f1_B": 0.6776
+    }
+  },
+  "total_samples": 42975,
+  "feature_cols": [
+    "hour",
+    "minute",
+    "day_of_week",
+    "day_of_month",
+    "month",
+    "last_winner",
+    "streak",
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_5",
+    "lag_10",
+    "lag_20",
+    "roll_mean_5",
+    "roll_mean_10",
+    "roll_mean_20",
+    "roll_mean_50"
+  ],
+  "trained_at": "2026-04-05T17:54:46.456318",
+  "data_from": "2026-03-05 01:07:01",
+  "data_to": "2026-04-04 23:58:44"
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casino Winner Predictor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">Casino AI Predictor</div>
+    <div class="header-right">
+      <span id="model-badge" class="badge">—</span>
+      <span id="clock"></span>
+    </div>
+  </header>
+
+  <main>
+    <!-- Prediction Card -->
+    <section class="card prediction-card" id="prediction-card">
+      <div class="card-title">Next Round Prediction</div>
+      <div class="prediction-body">
+        <div class="winner-display" id="winner-display">—</div>
+        <div class="confidence-label">Best Model Confidence</div>
+        <div class="confidence-bar-wrap">
+          <div class="confidence-bar" id="conf-bar"></div>
+        </div>
+        <div class="confidence-value" id="conf-value">—</div>
+
+        <div class="ensemble-row">
+          <div class="ensemble-item">
+            <span class="label">Ensemble Prediction</span>
+            <span class="value" id="ensemble-winner">—</span>
+          </div>
+          <div class="ensemble-item">
+            <span class="label">Ensemble Confidence</span>
+            <span class="value" id="ensemble-conf">—</span>
+          </div>
+          <div class="ensemble-item">
+            <span class="label">Model Votes (B)</span>
+            <span class="value" id="votes">—</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="per-model-row" id="per-model-row"></div>
+
+      <div class="actions">
+        <button id="btn-predict" class="btn primary" onclick="fetchPredict()">Predict Now</button>
+        <button id="btn-retrain" class="btn secondary" onclick="retrain()">Retrain Model</button>
+      </div>
+      <div id="retrain-status" class="retrain-status"></div>
+    </section>
+
+    <!-- Stats Row -->
+    <div class="stats-row">
+      <section class="card stat-card">
+        <div class="card-title">Overall Stats</div>
+        <div class="stat-grid" id="overall-stats"></div>
+      </section>
+
+      <section class="card stat-card">
+        <div class="card-title">Last 100 Rounds</div>
+        <div class="stat-grid" id="last100-stats"></div>
+      </section>
+
+      <section class="card stat-card">
+        <div class="card-title">Current Streak</div>
+        <div id="streak-display" class="streak-display"></div>
+      </section>
+    </div>
+
+    <!-- Charts Row -->
+    <div class="charts-row">
+      <section class="card chart-card">
+        <div class="card-title">Daily Win Distribution (Last 7 Days)</div>
+        <div id="daily-chart" class="daily-chart"></div>
+      </section>
+
+      <section class="card chart-card">
+        <div class="card-title">Recent History</div>
+        <div id="history-list" class="history-list"></div>
+      </section>
+    </div>
+
+    <!-- Model Info -->
+    <section class="card model-card">
+      <div class="card-title">Model Performance</div>
+      <div id="model-info-grid" class="model-info-grid"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
